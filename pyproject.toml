@@ -1,0 +1,27 @@
+[project]
+name = "pyc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "ipywidgets>=8.1.9",
+    "jupyter>=1.1.1",
+    "kagglehub>=1.0.3",
+    "marimo>=0.26.1",
+    "networkx>=3.7",
+    "pandas>=3.1.1",
+    "plotly>=7.2.0",
+    "plotnine>=0.15.9",
+    "polars>=2.2.0",
+    "pyvis>=0.3.2",
+    "quarto>=0.1.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
